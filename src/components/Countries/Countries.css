@@ -1,0 +1,12 @@
+.countries {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.visited_flag_container img {
+  width: 120px;
+  border-radius: 10px;
+  margin: 5px;
+  border: 2px solid yellow;
+}
